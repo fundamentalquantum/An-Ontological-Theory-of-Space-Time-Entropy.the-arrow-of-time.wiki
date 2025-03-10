@@ -1,5 +1,5 @@
- **# An Ontological Theory of Space‐Time‐Entropy**
-[https://zenodo.org/records/14835679](https://zenodo.org/records/14835679) ; DOI 10.5281/zenodo.14835679
+ **# An Ontological Theory of Space‐Time‐Entropy**/A thermodynamic time definition based on the Law of entropy increase
+[https://doi.org/10.5281/zenodo.14788393](https://doi.org/10.5281/zenodo.14788393)   DOI:10.5281/zenodo.14788393
 
 **3 dimensional matrix representation of time and entropy in space**
 
